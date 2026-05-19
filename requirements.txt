@@ -1,0 +1,9 @@
+numpy
+pandas
+geopandas
+matplotlib
+statsmodels
+scipy
+openpyxl
+pyarrow
+earthengine-api

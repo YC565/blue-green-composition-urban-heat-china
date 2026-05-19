@@ -1,0 +1,16 @@
+name: bluegreenheat
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - geopandas
+  - matplotlib
+  - statsmodels
+  - scipy
+  - openpyxl
+  - pyarrow
+  - pip
+  - pip:
+      - earthengine-api
